@@ -1,5 +1,7 @@
 # Einsteinian-156-Aristotle
 
+> **EP-001 downstream correction (2026-11-30):** The old source-closure application remains superseded; do not reuse it as a premise in an unconditional reconstruction or physical unification claim. The conditional projected-gluing repair remains valid within its documented class. [Cross-repository corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
